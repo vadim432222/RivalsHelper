@@ -2,6 +2,9 @@
   "version": "1.6.0",
   "download_url": "https://github.com/vadim432222/RivalsHelper/releases/latest",
   "changelog": [
-    "Initial release of RivalsHelper"
+    "First public release",
+    "Bind list overlay and notifications under the crosshair",
+    "Encrypted per-profile configs with automatic repair and backups",
+    "Update check and changelog window"
   ]
 }
