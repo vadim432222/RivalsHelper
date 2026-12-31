@@ -1,10 +1,8 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "download_url": "https://github.com/vadim432222/RivalsHelper/releases/latest",
   "changelog": [
-    "First public release",
-    "Bind list overlay and notifications under the crosshair",
-    "Encrypted per-profile configs with automatic repair and backups",
-    "Update check and changelog window"
+    "Fixed: the settings window no longer goes off screen",
+    "Added the Auto Check Updates switch"
   ]
 }
