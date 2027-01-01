@@ -1,8 +1,8 @@
 {
-  "version": "1.6.1",
+  "version": "1.7.0",
   "download_url": "https://github.com/vadim432222/RivalsHelper/releases/latest",
   "changelog": [
-    "Fixed: the settings window no longer goes off screen",
-    "Added the Auto Check Updates switch"
+    "Export and import profiles",
+    "Settings are split into tabs"
   ]
 }
