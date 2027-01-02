@@ -1,8 +1,10 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "download_url": "https://github.com/vadim432222/RivalsHelper/releases/latest",
   "changelog": [
-    "Export and import profiles",
-    "Settings are split into tabs"
+    "Completely new interface: macro tiles, side panel and bottom navigation",
+    "Turn macros on and off right on the tile",
+    "Profiles are exported as encrypted .rhp files",
+    "Configs moved to C:\\RivalsHelper\\config"
   ]
 }
