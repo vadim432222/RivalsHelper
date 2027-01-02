@@ -22,5 +22,6 @@ RivalsHelper is an external macro tool:
 
 ## Notes
 
-- Configs are stored in `C:\RivalsHelper`. They are encrypted for your Windows account and cannot be copied to another PC.
+- Configs are stored in `C:\RivalsHelper\config`, encrypted for your Windows account.
+- To share a profile, use Export and send the `.rhp` file. It works on any PC. It is not readable in a text editor, but it is not secret.
 - The EXE is not code-signed, so Windows SmartScreen or an antivirus may warn about it.
